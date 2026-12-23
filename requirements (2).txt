@@ -1,0 +1,4 @@
+python-telegram-bot>=21,<23
+pypdf>=4
+cryptography
+pillow>=10.1
